@@ -13,7 +13,7 @@
 
 ## Summary for the CFO
 
-1. **When.** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [P1 para C1]. The SECP has adopted it from the same date through S.R.O. 2444(I)/2025 [P2, as reported in A1 p. 12 and A2 p. 85]. For Saher:
+1. **When.** IFRS 18 replaces IAS 1 for annual periods beginning on or after 1 January 2027 [P1 para C1]. The SECP has adopted it from the same date through S.R.O. 2444(I)/2025 [P2]. For Saher:
    - the first IFRS 18 year is the **year ending 30 June 2028**;
    - the **year ending 30 June 2027 is restated** as the comparative; and
    - the first IFRS 18 quarterly report is for the quarter ending **30 September 2027**.
@@ -52,7 +52,7 @@ The IASB issued IFRS 18 in April 2024. It applies to annual periods beginning on
 In Pakistan, an IFRS becomes law only when the SECP notifies it in the Official Gazette. ICAP's Accounting Standards Board first runs due process, and ICAP's Council then recommends adoption. The SECP alone makes the final decision [P9 pp. 8–9].
 
 - **ICAP.** The Accounting Standards Board consulted stakeholders in Karachi, Lahore and Islamabad. It recommended adoption in line with the IASB's effective date of 1 January 2027. ICAP's Council approved this in August 2025 and recommended it to the SECP [P10 pp. 162–163].
-- **SECP.** S.R.O. 2444(I)/2025, dated 12 December 2025, replaces IAS 1 with IFRS 18 in S.R.O. 633(I)/2014. It applies to annual periods beginning on or after 1 January 2027 [P2, as reported in A1 p. 12]. Three listed companies quote the same number, date and effect in their published accounts [A2 p. 85; A3 note 3.3; A4 p. 14]. EFU's note quotes the S.R.O.'s wording that IAS 1 "shall be replaced with" IFRS 18 [A4 p. 14]. The S.R.O. itself could not be read online. ICAP's adoption page still shows "Not yet notified", but that copy appears to be out of date [P11] (see section 8).
+- **SECP.** S.R.O. 2444(I)/2025, dated 12 December 2025, was issued under section 510 read with section 225(1) of the Companies Act 2017. It modifies S.R.O. 633(I)/2014, so that IAS 1 "shall be replaced with" IFRS 18 and IFRS 19. These "shall be followed" for annual reporting periods beginning on or after 1 January 2027 [P2 p. 1]. Only unlisted subsidiaries without public accountability may use IFRS 19 [P2 p. 1, proviso]. As a listed company, Saher must apply IFRS 18 in full. Published accounts of listed companies quote the same S.R.O. [A1 p. 85; A2 note 3.3; A3 p. 14]. ICAP's adoption page still shows "Not yet notified", but that copy is out of date [P11].
 
 ---
 
@@ -71,7 +71,7 @@ Saher's year runs from 1 July to 30 June. Its first year beginning on or after 1
 Two practical consequences follow:
 
 - **FY2027 is already under way.** It will be published under IAS 1 in 2027 and then republished under IFRS 18 in 2028. Transactions should be captured with the new categories in mind now.
-- **Early adoption.** IFRS 18 permits it [P1 para C1]. The sources reviewed do not say whether the S.R.O. also permits it, and the benefit is small, so this paper recommends against it.
+- **Early adoption.** IFRS 18 permits it [P1 para C1]. The S.R.O. is silent: it requires IFRS 18 for periods beginning on or after 1 January 2027, and says nothing about earlier application [P2 p. 1]. The benefit is small, so this paper recommends against it.
 
 Section 4 uses FY2026 figures, the latest available, to illustrate the effect. The actual comparative will be FY2027.
 
@@ -104,7 +104,7 @@ Every company must present three totals and subtotals [P1 paras 69–72]:
 - **profit before financing and income taxes**, which is operating profit plus the investing category; and
 - **profit for the year**.
 
-The share of profit of associates is a required line item in the investing category [P1 paras 53(a), 75(a)(iii); A5 p. 35]. Companies may still show gross profit and profit before tax [P1 para 118(a), (e)].
+The share of profit of associates is a required line item in the investing category [P1 paras 53(a), 75(a)(iii); A4 p. 35]. Companies may still show gross profit and profit before tax [P1 para 118(a), (e)].
 
 ### 3.3 Management-defined performance measures (MPMs)
 
@@ -155,7 +155,7 @@ Expenses may still be presented by function [P1 para 78]. A company that does so
 |---|---:|---|---|
 | Revenue, cost of sales, distribution and administrative expenses | as presented | Operating | Residual [P1 para 52] |
 | Scrap sales | 100 | Operating | Normal trading income, not from an investing asset [P1 paras 52–53] |
-| Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations, not held to earn an independent return [P1 paras 52, 53(c); A6 p. 17] |
+| Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations, not held to earn an independent return [P1 paras 52, 53(c); A5 p. 17] |
 | WPPF and WWF | (70) | Operating | Not an income tax under IAS 12 [P1 paras 52, 67] |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable [P1 paras B53(a), B65–B66] |
 | Profit on bank deposits and T-bills | 140 | Investing | Cash and cash equivalents, or independent investments [P1 paras 53(b)–(c), 54, 56] |
@@ -272,7 +272,7 @@ The total change in cash does not change.
 5. **Build the expenses-by-nature note**, including the split of each total by line item [P1 para 83].
 6. **Rebuild the cash flow template.** Brief analysts that operating cash flow rises by about 220 purely because of reclassification [P4 paras 16–20, 34A].
 7. **Plan the September 2027 quarterly report**, with the new subtotals, the reconciliations and the MPM note [P1 paras C4–C5; P8 para 16A(m)].
-8. **Brief the audit committee**, and file a copy of S.R.O. 2444(I)/2025.
+8. **Brief the audit committee and board** on the timetable set by S.R.O. 2444(I)/2025 [P2 p. 1].
 9. **Do not adopt early.**
 
 ---
@@ -282,7 +282,7 @@ The total change in cash does not change.
 **Primary sources**
 
 - **P1:** IASB, *IFRS 18 Presentation and Disclosure in Financial Statements* (April 2024). Paragraphs 1–75: IFRS Foundation text, <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html>. Paragraphs 76–123 and B25: official EU reproduction, Commission Regulation (EU) 2026/338, <https://eur-lex.europa.eu/eli/reg/2026/338/oj>. Paragraphs B52–B54 and B65–B68: <https://standards.aasb.gov.au/node/3722>. Paragraphs C1–C7: <https://standards.aasb.gov.au/node/3723>. The last two are AASB 18, Australia's word-for-word adoption of IFRS 18, which uses the same paragraph numbers.
-- **P2:** SECP, S.R.O. 2444(I)/2025, 12 December 2025. *Not read directly. Its content is taken from A1 to A4.*
+- **P2:** SECP, Notification S.R.O. 2444(I)/2025, Islamabad, 12 December 2025, one page (file ref. SMD/PRDD/Comp/(108)/2023). Copy held in the project folder as "SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf".
 - **P3:** IFRS Foundation news release, 9 April 2024: <https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/>.
 - **P4:** IASB, *IAS 7 Statement of Cash Flows*, as amended by IFRS 18. Paragraphs 16–20: <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias7.html>. Paragraphs 33A and 34A: compiled AASB 107, same numbering, <https://standards.aasb.gov.au/node/6600>.
 - **P5:** IASB, *IFRS 18 Project Summary* (April 2024), pp. 2–3, 5, 7, 10, 13, 14: <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf>.
@@ -298,13 +298,11 @@ The total change in cash does not change.
 
 **Secondary sources**
 
-- **A1:** KPMG Taseer Hadi & Co., *Accounting and sustainability reporting newsletter, Q4 2025*, p. 12: <https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf>.
-- **A2:** Haleon Pakistan Limited, *Annual Report 2025*, p. 85: <https://dps.psx.com.pk/download/document/273664.pdf>.
-- **A3:** Rafhan Maize Products Co. Ltd., interim financial statements for the quarter ended 31 March 2026, note 3.3: <https://dps.psx.com.pk/download/document/276476.pdf>.
-- **A4:** EFU General Insurance Ltd., *Half Yearly Report 2026*, note 2.5, p. 14: <https://efuinsurance.com/resource/financials/financial-reports/2nd_qtr_2026.pdf>.
-- **A5:** EY, *Applying IFRS: A closer look at IFRS 18* (April 2026), p. 35: <https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf>.
-- **A6:** KPMG, *First Impressions: IFRS 18* (2024), p. 17: <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
-- **A7:** Pakistan Institute of Corporate Governance, *Corporate Governance Highlights, October–December 2025*, "Regulatory Updates" section: <http://picg.org.pk/wp-content/uploads/2026/02/PICG-Corporate-Governance-Highlights-Oct-Dec-2025.pdf>.
+- **A1:** Haleon Pakistan Limited, *Annual Report 2025*, p. 85: <https://dps.psx.com.pk/download/document/273664.pdf>.
+- **A2:** Rafhan Maize Products Co. Ltd., interim financial statements for the quarter ended 31 March 2026, note 3.3: <https://dps.psx.com.pk/download/document/276476.pdf>.
+- **A3:** EFU General Insurance Ltd., *Half Yearly Report 2026*, note 2.5, p. 14: <https://efuinsurance.com/resource/financials/financial-reports/2nd_qtr_2026.pdf>.
+- **A4:** EY, *Applying IFRS: A closer look at IFRS 18* (April 2026), p. 35: <https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf>.
+- **A5:** KPMG, *First Impressions: IFRS 18* (2024), p. 17: <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
 
 ---
 
@@ -314,8 +312,8 @@ The total change in cash does not change.
 
 | # | Point | What supports it | Remaining risk and action |
 |---|---|---|---|
-| A-i | Text of S.R.O. 2444(I)/2025 | Four sources agree on the number, date, effect and effective date (A1–A4), and A4 quotes its wording. A7 agrees on the date but prints "244", which is likely a typo. The SECP website was unreachable. | Low. File a copy from the SECP or the Gazette. |
-| A-ii | Whether the S.R.O. allows early adoption | Not stated in the sources reviewed | None, because early adoption is not recommended |
+| A-i | Where the S.R.O. copy came from | The text was read in full (P2), and its number, date and wording match published accounts (A1–A3). The copy was supplied by the company and was not downloaded from the SECP website, which could not be reached. | Very low. Optionally confirm it against the Gazette. |
+| A-ii | Whether early adoption is allowed in Pakistan | The S.R.O. does not address it [P2 p. 1] | None, because early adoption is not recommended |
 | A-iii | Exact wording of paragraphs not available on the IFRS Foundation's website (P1 B52–B54, B65–B68, C1–C7; P4 33A, 34A) | Read from official EU and Australian reproductions. Each point is also confirmed in IFRS Foundation material (P7, P12, P13, P14) | Very low. Check against the printed IFRS 18 before publication |
 
 Wording of paragraphs was checked for substance and sub-paragraph letters. Only text in quotation marks is reproduced exactly.
