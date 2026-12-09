@@ -88,9 +88,9 @@ Every item of income and expense falls into one of five categories: **operating,
   - other assets that generate a return largely independently of the company's other resources.
 - **Financing** covers two kinds of item:
   - interest and other effects of liabilities that arise only from raising finance, such as bank loans [P1 paras 59(a), 60, B52(a)];
-  - interest only on other liabilities, such as lease liabilities [P1 paras 59(b), 61, B53(c), B54(c); P11 slide 11].
+  - interest only on other liabilities, such as lease liabilities [P1 paras 59(b), 61, B53(c), B54(c)].
 - **Income taxes** covers tax within the scope of IAS 12 [P1 para 67].
-- **Foreign exchange differences** follow the item that caused them. For example, a difference on a trade payable is operating [P1 paras B53(a), B65–B66; P12]. If tracing them would involve undue cost or effort, they go to operating [P1 para B68; P12].
+- **Foreign exchange differences** follow the item that caused them. For example, a difference on a trade payable is operating [P1 paras B53(a), B65–B66(a)]. If tracing them would involve undue cost or effort, they go to operating [P1 para B68].
 
 Different rules apply to companies whose main business is investing or lending to customers [P1 paras 49, 56, 65]. Saher is a distributor, so these rules do not apply to it.
 
@@ -102,17 +102,17 @@ Every company must present three totals and subtotals [P1 paras 69–72]:
 - **profit before financing and income taxes**, which is operating profit plus the investing category; and
 - **profit for the year**.
 
-The share of profit of associates is a required line item in the investing category [P1 paras 53(a), 75(a)(iii); A4 p. 35]. Companies may still show gross profit and profit before tax [P1 para 118(a), (e)].
+The share of profit of associates is a required line item in the investing category [P1 paras 53(a), 54, 75(a)(iii)]. Companies may still show gross profit and profit before tax [P1 para 118(a), (e)].
 
 ### 3.3 Management-defined performance measures (MPMs)
 
 An MPM is a subtotal of income and expenses that meets three conditions [P1 para 117]:
 
 - it is used in public communications outside the financial statements;
-- it communicates management's view of overall performance; and
+- it communicates management's view of an aspect of the company's performance as a whole; and
 - it is not a subtotal that IFRS requires or that paragraph 118 lists.
 
-A subtotal used in public is presumed to reflect management's view, unless reasonable and supportable evidence shows otherwise [P1 paras 119–120]. Oral remarks, transcripts and social media do not count as public communications [P5 p. 10].
+A subtotal used in public is presumed to reflect management's view, unless reasonable and supportable evidence shows otherwise [P1 paras 119–120]. Public communications include management commentary, press releases and investor presentations, but not oral remarks, their transcripts or social media posts. Only measures for the same reporting period count [P1 paras B119–B120].
 
 Paragraph 118 lists subtotals that are **not** MPMs, including gross profit and profit before tax. Most relevant to Saher, it also lists **operating profit before depreciation, amortisation and IAS 36 impairments** [P1 para 118(a), (b), (e)].
 
@@ -123,13 +123,13 @@ For its MPMs, the company must disclose the following in a single note [P1 paras
 - a reconciliation to the most directly comparable IFRS subtotal; and
 - the tax effect and non-controlling-interest effect of each reconciling item, and how the tax effect was determined.
 
-The tax effect may be based on the statutory rate for the transaction, on a reasonable pro rata allocation of current and deferred tax, or on another more appropriate method [P1 paras B141–B142]. If an MPM is changed or dropped, the company must explain the change, give its reasons, and restate comparatives unless that is impracticable [P1 para 124]. The note is audited [P3], and the same disclosures are required in quarterly reports [P8 para 16A(m)].
+The tax effect may be based on the statutory rate for the transaction, on a reasonable pro rata allocation of current and deferred tax, or on another more appropriate method [P1 paras B141–B142]. If an MPM is changed, added or dropped, the company must explain the change, give its reasons, and restate comparatives unless that is impracticable [P1 para 124]. The note is audited [P3], and the same disclosures are required in quarterly reports [P8 para 16A(m)].
 
 ### 3.4 Grouping and splitting of information
 
 IFRS 18 requires items to be grouped by shared characteristics and split where they differ. Material information must not be obscured [P1 para 41]. The primary statements give a summary, and the notes give the detail [P1 paras 17–18, 42]. Labels must describe faithfully what a line contains [P1 para 43]. "Other" may be used only if no more informative label can be found [P1 para B25].
 
-Expenses may still be presented by function [P1 para 78]. A company that does so, as Saher does, must describe in words the nature of the expenses in each function line [P1 para 82(b)]. It must also disclose in a single note [P1 para 83; P5 p. 13]:
+Expenses may still be presented by function [P1 para 78]. A company that does so, as Saher does, must describe in words the nature of the expenses in each function line [P1 para 82(b)]. It must also disclose in a single note [P1 para 83]:
 
 - total depreciation, amortisation and employee benefits, together with impairment losses and inventory write-downs, each with their reversals; and
 - for each of these totals, the amount in each operating line item, and a list of any non-operating line items that also include part of it.
@@ -139,7 +139,7 @@ Expenses may still be presented by function [P1 para 78]. A company that does so
 - **New starting point.** The indirect method will start from **operating profit** [P4 paras 18(b), 20].
 - **Fixed classification.** For companies like Saher, which do not invest or lend as a main business:
   - interest and dividends received are **investing** cash flows;
-  - interest paid is a **financing** cash flow [P4 paras 16, 17(g), 34A; P13 p. 3]; and
+  - interest paid is a **financing** cash flow [P4 paras 16(i), 17(g), 34A]; and
   - dividends paid are **financing** cash flows for every company [P4 paras 17(f), 33A].
 
 ---
@@ -152,7 +152,7 @@ Expenses may still be presented by function [P1 para 78]. A company that does so
 |---|---:|---|---|
 | Revenue, cost of sales, distribution and administrative expenses | as presented | Operating | Residual [P1 para 52] |
 | Scrap sales | 100 | Operating | Normal trading income, not from an investing asset [P1 paras 52–53] |
-| Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations, not held to earn an independent return [P1 paras 52, 53(c); A5 p. 17] |
+| Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations, not held to earn an independent return [P1 paras 52, 53(c), B48(a)] |
 | WPPF and WWF | (70) | Operating | Not an income tax under IAS 12 [P1 paras 52, 67] |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable [P1 paras B53(a), B65–B66] |
 | Profit on bank deposits and T-bills | 140 | Investing | Cash and cash equivalents, or independent investments [P1 paras 53(b)–(c), 54, 56] |
@@ -223,7 +223,7 @@ The note also needs a short description of what each function line contains, dra
 | Add depreciation and amortisation | 300 | 300 |
 | **EBITDA** | **2,145** | **1,965** |
 
-The 1,965 figure equals the IFRS 18 subtotal **operating profit before depreciation, amortisation and IAS 36 impairments** (often shortened to OPDAI). That subtotal is listed in para 118(b), so it is **not an MPM**, provided all 300 of depreciation and amortisation sits in operating expenses (it does) and there are no IAS 36 impairments (B6). IFRS 18 does not define EBITDA. KPMG notes that labelling OPDAI as "EBITDA" is accurate only where a company has no investing-category income and no interest income in operating profit [A5 pp. 44–45]. Saher has 255 of investing income, so 1,965 should carry the IFRS 18 description, not "EBITDA", wherever Saher reports it [P1 para 43].
+The 1,965 figure equals the IFRS 18 subtotal **operating profit before depreciation, amortisation and IAS 36 impairments** (often shortened to OPDAI). That subtotal is listed in para 118(b), so it is **not an MPM**, provided all 300 of depreciation and amortisation sits in operating expenses (it does) and there are no IAS 36 impairments (B6). IFRS 18 does not use or define the term EBITDA. KPMG notes that labelling OPDAI as "EBITDA" is accurate only where a company has no investing-category income and no interest income in operating profit [A4 pp. 44–45]. Saher has 255 of investing income, so 1,965 should carry the IFRS 18 description, not "EBITDA", wherever Saher reports it [P1 para 43].
 
 If Saher kept the old figure of 2,145, which includes 180 of investing income, it would match no listed subtotal. It would then be an MPM needing an audited reconciliation to 1,965 [P1 paras 117, 119, 122–123].
 
@@ -243,8 +243,8 @@ On the reported basis, the covenant would be breached by a fall in EBITDA of abo
 
 ### 5.3 Investor briefings
 
-- **EBITDA.** Briefing on OPDAI (1,965), labelled as such, keeps it outside the MPM rules. Any measure called "EBITDA" that is calculated differently is an MPM [A5 pp. 44–45]. FY2027 should be restated on the same basis.
-- **Adjusted profit after tax.** This is profit for the year without the after-tax vehicle gain. It is a subtotal not listed in para 118. If it appears in written public communications such as slides or press releases, it **is an MPM** [P1 paras 117–119; P5 p. 10]. Confirming this is assumption B5. The note must reconcile it to profit for the year and give the tax effect of the 30 gain, including how that effect was determined [P1 para 123]. Using the 29.8% effective tax rate as a working proxy, which approximates a pro rata allocation of the year's tax (450 ÷ 1,510) [P1 para B141(b)], adjusted profit is 1,060 − (30 × 70.2%) = **about 1,039**.¹ Dropping the measure would not avoid disclosure, because para 124 requires an explanation of the change.
+- **EBITDA.** Briefing on OPDAI (1,965), labelled as such, keeps it outside the MPM rules. Any measure called "EBITDA" that is calculated differently is an MPM [A4 pp. 44–45]. FY2027 should be restated on the same basis.
+- **Adjusted profit after tax.** This is profit for the year without the after-tax vehicle gain. It is a subtotal not listed in para 118. If it appears in investor presentations, press releases or management commentary for the period, it **is an MPM** [P1 paras 117–119, B119–B120]. Confirming this is assumption B5. The note must reconcile it to profit for the year and give the tax effect of the 30 gain, including how that effect was determined [P1 para 123]. Using the 29.8% effective tax rate as a working proxy, which approximates a pro rata allocation of the year's tax (450 ÷ 1,510) [P1 para B141(b)], adjusted profit is 1,060 − (30 × 70.2%) = **about 1,039**.¹ Dropping the measure would not avoid disclosure, because para 124 requires an explanation of the change.
 
 ¹ *Management guidance: the actual cash tax will be at the marginal rate (29% plus any applicable super tax), applied to the taxable gain, not the accounting gain of 30. For the final MPM note, the tax effect should be determined under para B141, for example at the statutory rate on the transaction, including deferred tax, and kept separate from this cash-tax estimate.*
 
@@ -254,8 +254,8 @@ On the reported basis, the covenant would be breached by a fall in EBITDA of abo
 |---|---|---|
 | Starting point (indirect method) | Profit before tax 1,510 | Operating profit 1,665 [P4 paras 18(b), 20] |
 | Interest paid (395) | Operating | Financing [P4 paras 17(g), 34A] |
-| Interest received 135 | Operating | Investing [P4 paras 16, 34A] |
-| Dividends received 40 | Operating | Investing [P4 paras 16, 34A] |
+| Interest received 135 | Operating | Investing [P4 paras 16(i), 34A] |
+| Dividends received 40 | Operating | Investing [P4 paras 16(i), 34A] |
 | Dividends paid (300) | Financing | Financing [P4 paras 17(f), 33A] |
 | **Effect on operating cash flow** | – | **220 higher** (+395 − 135 − 40) |
 
@@ -281,27 +281,23 @@ The total change in cash does not change.
 
 **Primary sources**
 
-- **P1:** IASB, *IFRS 18 Presentation and Disclosure in Financial Statements* (April 2024). Paragraphs 1–75: IFRS Foundation text, <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html>. Paragraphs 76–125 and B25: official EU reproduction, Commission Regulation (EU) 2026/338, <https://eur-lex.europa.eu/eli/reg/2026/338/oj>. Paragraphs B52–B54, B65–B68 and B141–B142: <https://standards.aasb.gov.au/node/3722>. Paragraphs C1–C7: <https://standards.aasb.gov.au/node/3723>. The last two are AASB 18, Australia's word-for-word adoption of IFRS 18, which uses the same paragraph numbers.
+- **P1:** IASB, *IFRS 18 Presentation and Disclosure in Financial Statements* (April 2024), as published by the IFRS Foundation in *IFRS Accounting Standards: Issued Standards 2026*, Part A, pp. A999–A1075 (official text, including Appendices A–C). Copy held in the project files. Standard page: <https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/>.
 - **P2:** SECP, Notification S.R.O. 2444(I)/2025, Islamabad, 12 December 2025, one page (file ref. SMD/PRDD/Comp/(108)/2023). Copy held in the project folder as "SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf".
 - **P3:** IFRS Foundation news release, 9 April 2024: <https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/>.
-- **P4:** IASB, *IAS 7 Statement of Cash Flows*, as amended by IFRS 18. Paragraphs 16–20: <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias7.html>. Paragraphs 33A and 34A: compiled AASB 107, same numbering, <https://standards.aasb.gov.au/node/6600>.
+- **P4:** IASB, *IAS 7 Statement of Cash Flows*, as amended by IFRS 18 (paragraph 64), as published by the IFRS Foundation in *IFRS Accounting Standards: Issued Standards 2026*, Part A, pp. A1169–A1188 (official text). Copy held in the project files.
 - **P5:** IASB, *IFRS 18 Project Summary* (April 2024), pp. 2–3, 5, 7, 10, 13, 14: <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf>.
 - **P6:** IASB, *Reference Material for IFRS 18* (April 2024), pp. 1, 3, 5–6: <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/reference-material-for-ifrs18.pdf>.
 - **P7:** IASB, *Feedback Statement: IFRS 18* (April 2024), pp. 14, 29–30: <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/feedbackstatement-ifrs18-april2024.pdf>.
 - **P8:** IASB, *IAS 34 Interim Financial Reporting*, as amended by IFRS 18, paragraphs 16A(m) and 61: <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias34.html>.
 - **P9:** IFRS Foundation, *Jurisdictional profile: Pakistan* (11 July 2024), pp. 8–9: <https://www.ifrs.org/content/dam/ifrs/publications/jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf>.
 - **P10:** ICAP, *Reports of the Boards 2025*, pp. 162–163: <https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf>.
-- **P11:** IASB webinar slides, *Subtotals and categories in the statement of profit or loss* (16 May 2024), slide 11: <https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/subtotals-and-categories-webinar-slides.pdf>.
-- **P12:** IFRS Interpretations Committee, agenda decision on classifying foreign exchange differences from intragroup monetary items (April 2026), which quotes IFRS 18 paragraphs B65 and B68: <https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/classification-of-fx-diff-from-intragroup-monetary-liability-or-asset-apr-26.pdf>.
-- **P13:** IASB staff paper AP20C (March 2025), p. 3, footnote 1, which summarises IAS 7 paragraphs 33A and 34A: <https://www.ifrs.org/content/dam/ifrs/meetings/2025/march/iasb/ap20c-analysis-financial-statements.pdf>.
 
 **Secondary sources**
 
 - **A1:** Haleon Pakistan Limited, *Annual Report 2025*, p. 85: <https://dps.psx.com.pk/download/document/273664.pdf>.
 - **A2:** Rafhan Maize Products Co. Ltd., interim financial statements for the quarter ended 31 March 2026, note 3.3: <https://dps.psx.com.pk/download/document/276476.pdf>.
 - **A3:** EFU General Insurance Ltd., *Half Yearly Report 2026*, note 2.5, p. 14: <https://efuinsurance.com/resource/financials/financial-reports/2nd_qtr_2026.pdf>.
-- **A4:** EY, *Applying IFRS: A closer look at IFRS 18* (April 2026), p. 35: <https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf>.
-- **A5:** KPMG, *First Impressions: IFRS 18* (2024), pp. 17, 44–45 (section 2.3.4, "EBITDA"): <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
+- **A4:** KPMG, *First Impressions: IFRS 18* (2024), pp. 44–45 (section 2.3.4, "EBITDA"): <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
 
 ---
 
@@ -313,9 +309,9 @@ The total change in cash does not change.
 |---|---|---|---|
 | A-i | Where the S.R.O. copy came from | The text was read in full (P2), and its number, date and wording match published accounts (A1–A3). The copy was supplied by the company and was not downloaded from the SECP website, which could not be reached. | Very low. Optionally confirm it against the Gazette. |
 | A-ii | Whether early adoption is allowed in Pakistan | The S.R.O. does not address it [P2 p. 1] | None, because early adoption is not recommended |
-| A-iii | Exact wording of paragraphs not available on the IFRS Foundation's website (P1 B52–B54, B65–B68, B141–B142, C1–C7; P4 33A, 34A) | Read from official EU and Australian reproductions. Each point is also confirmed in IFRS Foundation material (P7, P11, P12, P13) | Very low. Check against the printed IFRS 18 before publication |
+| A-iii | Exact wording of IFRS 18 and IAS 7 | **Resolved.** Every IFRS 18 and IAS 7 paragraph cited was checked against the IFRS Foundation's official text (P1, P4) | None |
 
-Wording of paragraphs was checked for substance and sub-paragraph letters. Only text in quotation marks is reproduced exactly.
+All IFRS 18 and IAS 7 citations, including sub-paragraph letters, were checked against the official text. Only text in quotation marks is reproduced exactly.
 
 ### B. Assumptions about Saher for management to confirm
 
