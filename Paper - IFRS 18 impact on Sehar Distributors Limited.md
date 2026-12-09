@@ -88,11 +88,11 @@ Every item of income and expense falls into one of five categories: **operating,
   - other assets that generate a return largely independently of the company's other resources.
 - **Financing** covers two kinds of item:
   - interest and other effects of liabilities that arise only from raising finance, such as bank loans [P1 paras 59(a), 60, B52(a)];
-  - interest only on other liabilities, such as lease liabilities [P1 paras 59(b), 61, B53(c), B54(c)].
+  - interest only on other liabilities that Saher identifies when applying another IFRS, such as lease liabilities [P1 paras 59(b), 61, B53(c), B54(c)].
 - **Income taxes** covers tax within the scope of IAS 12 [P1 para 67].
 - **Foreign exchange differences** follow the item that caused them. For example, a difference on a trade payable is operating [P1 paras B53(a), B65–B66(a)]. If tracing them would involve undue cost or effort, they go to operating [P1 para B68].
 
-Different rules apply to companies whose main business is investing or lending to customers [P1 paras 49, 56, 65]. Saher is a distributor, so these rules do not apply to it.
+Different rules apply to companies whose main business is investing or lending to customers [P1 paras 49, 56, 65]. They do not apply to Saher, a distributor.
 
 ### 3.2 New required subtotals
 
@@ -317,7 +317,7 @@ All IFRS 18 and IAS 7 citations, including sub-paragraph letters, were checked a
 
 | # | Assumption | Where used | Status |
 |---|---|---|---|
-| B1 | Scrap sales, the vehicle gain and WPPF/WWF are operating | Section 4 | **Confirmed.** Still to check: whether the 70 includes interest on WPPF balances, which would be financing [P1 para 61] |
+| B1 | Scrap sales, the vehicle gain and WPPF/WWF are operating | Section 4 | **Confirmed.** Still to check: whether the 70 includes interest on WPPF balances, and whether Saher identifies it when applying another IFRS. If so, it would be financing [P1 para 61] |
 | B2 | T-bills are cash equivalents or independent investments | Section 4.1 | Either way they are investing, so totals are unaffected |
 | B3 | The covenant uses reported figures, and finance costs are the full 410 | Section 5.2 | **Check the loan agreement immediately** |
 | B4 | 29.8% is used as the tax proxy for the vehicle gain | Section 5.3 | Proxy agreed with management. The final note needs a para B141 method. The cash tax is 29% plus super tax on the taxable gain |
