@@ -41,17 +41,17 @@ The IASB issued IFRS 18 in April 2024. It applies to annual reporting periods be
 
 ### 1.3 How transition works
 
-- **Full retrospective application.** IFRS 18 is applied retrospectively under IAS 8, so comparatives are restated. The quantitative disclosure normally required by IAS 8 paragraph 28(f) is not needed [S1 para C2].
-- **Reconciliation for the comparative year.** For the comparative period, the company must reconcile each line item in the statement of profit or loss, as restated, to the amount previously presented under IAS 1 [S1 para C3].
-- **Interim reports in the first year.** In the first year, an IAS 34 reporter must present each heading and subtotal it expects to use in its annual statements, even in condensed reports [S1 para C4]. It must also give the line-item reconciliations for the comparative interim periods [S1 para C5]. Reconciliations for the current period or earlier periods are optional [S1 para C6].
-- **Associates.** On first application, an eligible entity may switch an associate from the equity method to fair value through profit or loss [S1 para C7]. This choice is limited to entities such as venture capital organisations under IAS 28 paragraph 18, so it is unlikely to apply to Saher's logistics associate.
+- **Full retrospective application.** IFRS 18 is applied retrospectively under IAS 8, so comparatives are restated. The quantitative disclosure normally required by IAS 8 paragraph 28(f) is not needed [S1 para C2]. The IASB considered allowing prospective application and rejected it [S12 p. 30].
+- **Reconciliation for the comparative year.** For the comparative period, the company must reconcile each line item in the statement of profit or loss, as restated, to the amount previously presented under IAS 1 [S1 para C3; S12 p. 30].
+- **Interim reports in the first year.** In the first year, an IAS 34 reporter must present each heading and subtotal it expects to use in its annual statements, even in condensed reports [S1 para C4]. It must also give the line-item reconciliations for the comparative interim periods [S1 para C5]. Reconciliations for the current period or earlier periods are optional [S1 para C6]. The IASB confirms that the same reconciliations apply in interim and annual statements [S12 p. 30].
+- **Associates.** On first application, an eligible entity may switch an associate from the equity method to fair value through profit or loss [S1 para C7; S12 p. 14]. This choice is limited to entities such as venture capital organisations under IAS 28 paragraph 18, so it is unlikely to apply to Saher's logistics associate.
 
 ### 1.4 Status in Pakistan
 
 In Pakistan, listed companies apply IFRS as notified by the SECP. The ICAP adoption-status table therefore shows a separate "SECP effective date" for each standard [S6].
 
 - **ICAP's recommendation.** ICAP's Accounting Standards Board held consultations in Karachi, Lahore and Islamabad. It then recommended adopting IFRS 18 in line with the IASB effective date of 1 January 2027. ICAP's Council approved the recommendation in August 2025 and sent it to the SECP [S5 pp. 162–163].
-- **SECP notification.** The SECP issued S.R.O. 2444(I)/2025, dated 12 December 2025. It amends S.R.O. 633(I)/2014 to replace IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 [S8 p. 12]. Haleon Pakistan Limited's 2025 annual report describes the same notification [S9 p. 85].
+- **SECP notification.** The SECP issued S.R.O. 2444(I)/2025, dated 12 December 2025. It amends S.R.O. 633(I)/2014 to replace IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027 [S8 p. 12]. Haleon Pakistan Limited's 2025 annual report describes the same notification [S9 p. 85]. The Pakistan Institute of Corporate Governance also reports the 12 December 2025 notification and the 1 January 2027 date. Its text prints the number as "244(I)/2025", which is most likely a typing error [S14].
 - **Caveat.** The SECP website could not be reached to read the S.R.O. itself. The ICAP adoption-status page still shows "Not yet notified", but the date that copy was taken is unknown and it may be out of date [S6]. The finance team should save a copy of the S.R.O. in the transition file (see section 8).
 
 ---
@@ -92,7 +92,7 @@ Every item of income and expense is classified in one of five categories: **oper
   - for liabilities that arise only from raising finance, such as bank loans, the interest and other effects of measuring them [S1 paras 59(a), 60];
   - for other liabilities, only interest and the effects of changes in interest rates [S1 paras 59(b), 61]. Interest on lease liabilities is an example of this second kind and is classified in financing [S1 paras B53(c), B54(c); S10 p. 30].
 - **Income taxes** holds tax expense within the scope of IAS 12 [S1 para 67].
-- **Foreign exchange differences** go in the same category as the item that gave rise to them [S2 p. 7; S11 pp. 33–35, citing paras B65–B66].
+- **Foreign exchange differences** go in the same category as the item that gave rise to them. For example, exchange differences on a foreign-currency receivable are operating, and on foreign-currency debt they are financing [S1 paras B65–B66; S2 p. 7]. If tracing them would involve undue cost or effort, they go to operating [S1 para B68].
 
 A different classification applies to a company whose main business is investing in assets or providing finance to customers [S1 paras 49, 56, 65]. As a distributor, Saher does not have either of these main business activities, so the general rules above apply.
 
@@ -158,7 +158,7 @@ Companies can still present operating expenses by nature, by function, or by a m
 IFRS 18 also amends IAS 7 in two ways [S2 p. 14]:
 
 - **New starting point.** Under the indirect method, operating cash flows are calculated starting from **operating profit or loss** [S4 paras 18(b), 20].
-- **Fixed classification of interest and dividends.** The current choices are largely removed. For most companies, interest received and dividends received are **investing** cash flows [S4 para 16]. Interest paid is a **financing** cash flow [S4 para 17(g)], and dividends paid are also **financing** [S4 para 17(f)]. IAS 7 points to paragraphs 33A and 34A–34D for the detailed rules.
+- **Fixed classification of interest and dividends.** The current choices are largely removed. A company without a specified main business activity, such as Saher, classifies interest received and dividends received as **investing** cash flows, and interest paid as a **financing** cash flow [S4 paras 16, 17(g), 34A; S13 p. 3]. Every company classifies dividends paid as **financing** [S4 paras 17(f), 33A]. Different rules apply to companies whose main business is investing or providing finance to customers [S4 paras 34B–34D].
 
 ---
 
@@ -172,7 +172,7 @@ IFRS 18 also amends IAS 7 in two ways [S2 p. 14]:
 | Scrap sales | 100 | Operating | Arises from normal trading; not from an investing asset [S1 paras 52–53] |
 | Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations and do not generate a return independently [S1 paras 52–53(c); S11 p. 17] |
 | WPPF and WWF | (70) | Operating | Not an income tax under IAS 12, so it is not in the income taxes category; residual [S1 paras 52, 67] |
-| Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable, which is operating [S2 p. 7; S11 pp. 33–35] |
+| Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable, which is operating [S1 paras B53(a), B65–B66] |
 | Profit on bank deposits and T-bills | 140 | Investing | Cash and cash equivalents, or investments that generate a return independently [S1 paras 53(b)–(c), 54, 56] |
 | Dividends from listed shares | 40 | Investing | Investment that generates a return independently [S1 paras 53(c), 54] |
 | Share of profit of associate | 75 | Investing | Equity-accounted associate [S1 paras 53(a), 54, 75(a)(iii)] |
@@ -289,10 +289,10 @@ IFRS 18 changes presentation only. Saher's cash flows, its profit and its abilit
 | Cash flow | Today | Under amended IAS 7 |
 |---|---|---|
 | Starting point of indirect method | Profit before tax 1,510 | Operating profit 1,665 [S4 paras 18(b), 20] |
-| Interest paid (395) | Operating | Financing [S4 para 17(g)] |
-| Interest received 135 | Operating | Investing [S4 para 16] |
-| Dividends received 40 | Operating | Investing [S4 para 16] |
-| Dividends paid (300) | Financing | Financing, no change [S4 para 17(f)] |
+| Interest paid (395) | Operating | Financing [S4 paras 17(g), 34A] |
+| Interest received 135 | Operating | Investing [S4 paras 16, 34A] |
+| Dividends received 40 | Operating | Investing [S4 paras 16, 34A] |
+| Dividends paid (300) | Financing | Financing, no change [S4 paras 17(f), 33A] |
 | Net effect on operating cash flow | – | **220 higher** (+395 − 135 − 40) |
 
 The figure for operating cash flow will look stronger, but the total change in cash is unchanged.
@@ -317,31 +317,35 @@ The figure for operating cash flow will look stronger, but the total change in c
 
 **Primary sources**
 
-- **S1:** IASB, *IFRS 18 Presentation and Disclosure in Financial Statements* (April 2024). Paragraphs 1–75 were read from the IFRS Foundation's HTML edition: <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html>. Paragraphs 76–123 and B25–B64 were read from the official text of IFRS 18 reproduced in Commission Regulation (EU) 2026/338 of 13 February 2026: <https://eur-lex.europa.eu/eli/reg/2026/338/oj>. Paragraphs C1–C7 were read from AASB 18 Appendix C, which reproduces IFRS 18 Appendix C word for word apart from added Australian paragraphs: <https://standards.aasb.gov.au/node/3723>. Standard page: <https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/>.
+- **S1:** IASB, *IFRS 18 Presentation and Disclosure in Financial Statements* (April 2024). Paragraphs 1–75 were read from the IFRS Foundation's HTML edition: <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html>. Paragraphs 76–123 and B25–B64 were read from the official text of IFRS 18 reproduced in Commission Regulation (EU) 2026/338 of 13 February 2026: <https://eur-lex.europa.eu/eli/reg/2026/338/oj>. Paragraphs B53–B54 and B65–B68 were read from AASB 18 Appendix B: <https://standards.aasb.gov.au/node/3722>. Paragraphs C1–C7 were read from AASB 18 Appendix C: <https://standards.aasb.gov.au/node/3723>. AASB 18 is Australia's word-for-word adoption of IFRS 18, with the same paragraph numbers; its extra Australian paragraphs carry an "Aus" prefix and are not used in this paper. Standard page: <https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/>.
 - **S2:** IASB, *IFRS 18 Project Summary* (April 2024): <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf>.
 - **S3:** IFRS Foundation news release, "New IFRS Accounting Standard will aid investor analysis of companies' financial performance" (9 April 2024): <https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/>.
-- **S4:** IASB, *IAS 7 Statement of Cash Flows*, as amended by IFRS 18 (IFRS Foundation issued-standards HTML, 2025): <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias7.html>.
+- **S4:** IASB, *IAS 7 Statement of Cash Flows*, as amended by IFRS 18 (IFRS Foundation issued-standards HTML, 2025): <https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ias7.html> (paragraphs 16, 17(f), 17(g), 18(b), 20). Paragraphs 31, 33A and 34A–34D were read from the compiled AASB 107, which incorporates the same amendments with the same numbering: <https://standards.aasb.gov.au/node/6600>.
 - **S5:** ICAP, *Reports of the Boards 2025*, Accounting Standards Board report, pp. 162–163: <https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf>.
 - **S6:** ICAP, "IFRS / IAS Adoption Status": <https://temp.icap.org.pk/standards/ifrsadoption> (stored copy; date of copy unknown).
-- **S7:** SECP, S.R.O. 2444(I)/2025 dated 12 December 2025. **Not read directly**, because the SECP website could not be reached. Its content is taken from S8 and S9.
+- **S7:** SECP, S.R.O. 2444(I)/2025 dated 12 December 2025. **Not read directly**, because the SECP website could not be reached on two attempts. Its content is taken from S8, S9 and S14.
+- **S12:** IASB, *Feedback Statement: IFRS 18* (April 2024), pp. 14, 29–30: <https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/feedbackstatement-ifrs18-april2024.pdf>.
+- **S13:** IASB staff paper AP20C, IASB meeting March 2025, p. 3, footnote 1: <https://www.ifrs.org/content/dam/ifrs/meetings/2025/march/iasb/ap20c-analysis-financial-statements.pdf>. It paraphrases IAS 7 paragraphs 33A and 34A.
 
 **Secondary sources**
 
 - **S8:** KPMG Taseer Hadi & Co., *Accounting and sustainability reporting newsletter, Q4 2025*, p. 12: <https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf>.
 - **S9:** Haleon Pakistan Limited, *Annual Report 2025*, p. 85 (filed with PSX 7 April 2026): <https://dps.psx.com.pk/download/document/273664.pdf>.
 - **S10:** EY, *Applying IFRS: A closer look at IFRS 18* (updated April 2026), pp. 3, 30, 35: <https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf>.
-- **S11:** KPMG, *First Impressions: IFRS 18* (2024), pp. 17, 33–35: <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
+- **S11:** KPMG, *First Impressions: IFRS 18* (2024), p. 17: <https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/ifrg/2024/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf>.
+- **S14:** Pakistan Institute of Corporate Governance, *Corporate Governance Highlights, Quarterly Update October–December 2025*, "Regulatory Updates" section (no page numbers): <http://picg.org.pk/wp-content/uploads/2026/02/PICG-Corporate-Governance-Highlights-Oct-Dec-2025.pdf>.
 
 ---
 
 ## 8. What could not be verified
 
-1. **The SECP S.R.O. itself.** S.R.O. 2444(I)/2025 was not read from the SECP. Its date, number and effect come from two secondary sources (S8, S9) that agree with each other. The ICAP adoption page (S6) still shows "Not yet notified", probably because that copy is out of date.
-2. **IAS 7 paragraphs 33A and 34A–34D.** Their wording was not visible. The cash flow classification relies on IAS 7 paragraphs 16, 17(f) and 17(g), which refer to them, and on S2 p. 14.
-3. **IFRS 18 paragraphs B65–B68 (foreign exchange differences).** These were read only through S2 p. 7 and S11 pp. 33–35, not directly.
-4. **IFRS 18 Appendix C.** This was read from the AASB 18 reproduction, not the IFRS Foundation's own text.
-5. **Lease interest paragraph references (B53(c), B54(c)).** These were read through a tool that summarises the EU text, and are supported by S10 p. 30.
-6. **WPPF interest.** Management has confirmed that scrap sales, WPPF/WWF and the vehicle disposal gain are operating. Not yet checked: whether any interest on WPPF balances retained by Saher is included in the 70, which would belong in financing [S1 para 61].
+*Second verification pass (9 December 2026): the IAS 7 paragraphs, the foreign exchange and lease paragraphs, and the transition rules are now confirmed. Items that remain open are below.*
+
+1. **The SECP S.R.O. itself.** S.R.O. 2444(I)/2025 has still not been read from the SECP, because the SECP website could not be reached. Three independent sources (S8, S9, S14) agree on the date (12 December 2025), the effect (IFRS 18 replaces IAS 1) and the effective date (periods beginning on or after 1 January 2027). One of them (S14) prints the number as 244 instead of 2444, which is most likely a typing error. The ICAP adoption page (S6) still shows "Not yet notified", which is probably an out-of-date copy. **Action:** obtain a copy of the S.R.O. from the SECP or the Gazette of Pakistan.
+2. **Mirror texts.** IFRS 18 paragraphs B53–B54, B65–B68 and C1–C7, and IAS 7 paragraphs 31, 33A and 34A–34D, were read from the Australian word-for-word adoptions (AASB 18, AASB 107), because the IFRS Foundation's own web text is cut off before those paragraphs. Their substance is confirmed by IASB materials: S12 pp. 29–30 for transition, S13 p. 3 for IAS 7 paragraphs 33A and 34A, and S2 p. 7 for foreign exchange differences. A final check against the IFRS Foundation's printed IFRS 18 is still advisable.
+3. **Paragraphs 76–123 and B25–B26** were read from the EU's official reproduction of IFRS 18 (S1), not from the IFRS Foundation's own text. The EU text reproduces the standard as issued.
+4. **Not checkable from public sources.** Items 5–12 below depend on Saher's own records or agreements. They cannot be verified by research, and remain for management to confirm.
+5. **WPPF interest.** Management has confirmed that scrap sales, WPPF/WWF and the vehicle disposal gain are operating. Not yet checked: whether any interest on WPPF balances retained by Saher is included in the 70, which would belong in financing [S1 para 61].
 7. **Whether the T-bills are cash equivalents.** Either way the income is investing, so the totals do not change.
 8. **The loan agreement (flagged for immediate verification).** It is not known whether the EBITDA definition is frozen GAAP, or whether "finance costs" means the full 410 including lease interest. The paper uses reported figures as the primary basis, with a frozen-GAAP pro-forma in section 5.2.
 9. **Tax effect of the vehicle disposal gain.** The 29.8% effective rate used in section 5.3 is a working proxy. The actual effect depends on the tax gain, which has not been computed, at 29% plus any applicable super tax.
