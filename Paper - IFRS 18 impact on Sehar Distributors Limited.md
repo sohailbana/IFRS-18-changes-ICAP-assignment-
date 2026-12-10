@@ -2,12 +2,12 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **From:** Financial Reporting
-**Date:** 9 December 2026
-**Status:** Draft for review
+**Date:** 9 December 2026, revised 10 December 2026
+**Status:** Draft for review. The revision records management's answers to assumptions B1–B9 (section 8B) and the IAS 8 check (section 8A).
 
 *Saher Distributors Limited is a fictional company used for an ICAP assignment. All amounts are in Rs million.*
 
-**Citations.** Codes beginning with **P** are primary sources (IASB, IFRS Foundation, SECP, ICAP). Codes beginning with **A** are secondary sources, such as audit firms and listed companies. Both are numbered in the order they first appear, and section 7 lists them. For example, "[P1 para 69]" means IFRS 18 paragraph 69. Section 8 lists what could not be verified and the assumptions management needs to confirm.
+**Citations.** Codes beginning with **P** are primary sources (IASB, IFRS Foundation, SECP, ICAP). Codes beginning with **A** are secondary sources, such as audit firms and listed companies. Both are numbered in the order they first appear, and section 7 lists them. For example, "[P1 para 69]" means IFRS 18 paragraph 69. Section 8 lists what could not be verified and the assumptions, with management's answers.
 
 ---
 
@@ -18,8 +18,8 @@
    - the **year ending 30 June 2027 is restated** as the comparative; and
    - the first IFRS 18 quarterly report is for the quarter ending **30 September 2027**.
 2. **Profit is unchanged, but operating profit falls.** Profit before tax stays at 1,510. Operating profit falls from **1,845 to 1,665**, because 180 of interest and dividend income moves to the new investing category.
-3. **EBITDA and the covenant.** Calculated Saher's way (operating profit plus depreciation and amortisation), EBITDA falls from **2,145 to 1,965**. If the covenant is tested on reported figures, cover falls from **5.23 to 4.79 times** finance costs, against a minimum of 4.0. On that basis it still passes, but headroom falls from 505 to 325, which is 36% less. The loan agreement must be checked to confirm the basis.
-4. **Investor measures come under audit.** If Saher's briefings are issued in writing, adjusted profit after tax becomes a "management-defined performance measure" (MPM). It would then need a reconciliation and explanation in an audited note [P1 paras 117, 122–123; P3]. So would the old EBITDA figure, if Saher kept it.
+3. **EBITDA and the covenant.** Calculated Saher's way (operating profit plus depreciation and amortisation), EBITDA falls from **2,145 to 1,965**. If the covenant is tested on reported figures, cover falls from **5.23 to 4.79 times** finance costs, against a minimum of 4.0. On that basis it still passes, but headroom falls from 505 to 325, which is 36% less. The CFO is checking the loan agreement to confirm the basis (B3).
+4. **Investor measures and audit.** A subtotal such as adjusted profit after tax becomes a "management-defined performance measure" (MPM) if it is used in public communications. It then needs a reconciliation and explanation in an audited note [P1 paras 117, 122–123; P3]. Management confirms Saher does not use adjusted profit after tax in public communications (B5), so it is not an MPM at present; the test is repeated each period. The old EBITDA figure would be an MPM if Saher kept it in public communications.
 5. **Cash flow statement.** Saher currently shows all three items under operating activities. Interest paid of 395 moves to financing activities. Interest received of 135 and dividends received of 40 move to investing activities. The indirect method will start from operating profit [P4 paras 18(b), 34A]. On FY2026 figures, operating cash flow would be 220 higher.
 
 ---
@@ -155,14 +155,14 @@ Expenses may still be presented by function [P1 para 78]. A company that does so
 | Gain on disposal of delivery vehicles | 30 | Operating | The vehicles are used in operations, not held to earn an independent return [P1 paras 52, 53(c), B48(a)] |
 | WPPF and WWF | (70) | Operating | Not an income tax under IAS 12 [P1 paras 52, 67] |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable [P1 paras B53(a), B65–B66] |
-| Profit on bank deposits and T-bills | 140 | Investing | Cash and cash equivalents, or independent investments [P1 paras 53(b)–(c), 54, 56] |
+| Profit on bank deposits and T-bills | 140 | Investing | Bank deposits: cash and cash equivalents; T-bills: independent investments, confirmed (B2) [P1 paras 53(b)–(c), 54, 56] |
 | Dividends from listed shares | 40 | Investing | Investment that earns an independent return [P1 paras 53(c), 54] |
 | Share of profit of associate | 75 | Investing | Associate [P1 paras 53(a), 54, 75(a)(iii)] |
 | Interest on running finance and term loan | (350) | Financing | Liability that arises only from raising finance [P1 paras 59(a), 60, B52(a)] |
 | Interest on lease liabilities | (60) | Financing | Interest on another liability [P1 paras 59(b), 61, B54(c)] |
 | Taxation | (450) | Income taxes | [P1 para 67] |
 
-Management has confirmed that scrap sales, the vehicle gain and WPPF/WWF are operating items.
+Management has confirmed that scrap sales, the vehicle gain and WPPF/WWF are operating items, and that the WPPF/WWF charge includes no interest on WPPF balances (B1).
 
 ### 4.2 Restated statement of profit or loss for the year ended 30 June 2026 (illustrative)
 
@@ -207,7 +207,7 @@ Management has confirmed that scrap sales, the vehicle gain and WPPF/WWF are ope
 | Amortisation | 20 | Administrative expenses (software) |
 | Employee benefits | 1,150 | Cost of sales, distribution and administrative expenses, to be split from the ledger |
 | Inventory write-downs (net of reversals) | 45 | Cost of sales. Reversals: none reported |
-| Impairment losses and reversals (IAS 36) | none reported | – |
+| Impairment losses and reversals (IAS 36) | none (confirmed, B6) | – |
 
 The note also needs a short description of what each function line contains, drawn from the "What is inside it" column of Saher's current statement [P1 para 82(b)]. All five totals sit within operating line items, so no non-operating line needs to be listed (see B8).
 
@@ -223,13 +223,13 @@ The note also needs a short description of what each function line contains, dra
 | Add depreciation and amortisation | 300 | 300 |
 | **EBITDA** | **2,145** | **1,965** |
 
-The 1,965 figure equals the IFRS 18 subtotal **operating profit before depreciation, amortisation and IAS 36 impairments** (often shortened to OPDAI). That subtotal is listed in para 118(b), so it is **not an MPM**, provided all 300 of depreciation and amortisation sits in operating expenses (it does) and there are no IAS 36 impairments (B6). IFRS 18 does not use or define the term EBITDA. KPMG notes that labelling OPDAI as "EBITDA" is accurate only where a company has no investing-category income and no interest income in operating profit [A4 pp. 44–45]. Saher has 255 of investing income, so 1,965 should carry the IFRS 18 description, not "EBITDA", wherever Saher reports it [P1 para 43].
+The 1,965 figure equals the IFRS 18 subtotal **operating profit before depreciation, amortisation and IAS 36 impairments** (often shortened to OPDAI). That subtotal is listed in para 118(b), so it is **not an MPM**, provided all 300 of depreciation and amortisation sits in operating expenses (it does) and there are no IAS 36 impairments (management confirms there are none, B6). IFRS 18 does not use or define the term EBITDA. KPMG notes that labelling OPDAI as "EBITDA" is accurate only where a company has no investing-category income and no interest income in operating profit [A4 pp. 44–45]. Saher has 255 of investing income, so 1,965 should carry the IFRS 18 description, not "EBITDA", wherever Saher reports it [P1 para 43].
 
 If Saher kept the old figure of 2,145, which includes 180 of investing income, it would match no listed subtotal. It would then be an MPM needing an audited reconciliation to 1,965 [P1 paras 117, 119, 122–123].
 
 ### 5.2 Loan covenant (EBITDA of at least 4 times finance costs)
 
-The brief sets the covenant as EBITDA of at least 4 times finance costs. This paper applies it to **reported figures**, as an illustrative test rather than a confirmed contractual result. The loan agreement has not been seen. If it defines EBITDA under the accounting rules in force when the loan was signed ("frozen GAAP"), the right-hand column applies instead.
+The brief sets the covenant as EBITDA of at least 4 times finance costs. This paper applies it to **reported figures**, as an illustrative test rather than a confirmed contractual result. The CFO is reviewing the loan agreement (B3). If it defines EBITDA under the accounting rules in force when the loan was signed ("frozen GAAP"), the right-hand column applies instead.
 
 | | Reported basis (IFRS 18) | Pro forma: frozen GAAP (IAS 1) |
 |---|---:|---:|
@@ -239,14 +239,14 @@ The brief sets the covenant as EBITDA of at least 4 times finance costs. This pa
 | Minimum EBITDA (4 × 410) | 1,640 | 1,640 |
 | Headroom | **325** | 505 |
 
-On the reported basis, the covenant would be breached by a fall in EBITDA of about 17% (325 ÷ 1,965), or a rise in finance costs of about 20% (to roughly 491). **The loan agreement's definition must be checked immediately**, before the FY2027 comparative is finalised. IFRS 18 changes presentation only. Saher's cash, its profit and its ability to repay are unchanged.
+On the reported basis, the covenant would be breached by a fall in EBITDA of about 17% (325 ÷ 1,965), or a rise in finance costs of about 20% (to roughly 491). **The CFO must check the loan agreement's definition immediately**, before the FY2027 comparative is finalised. IFRS 18 changes presentation only. Saher's cash, its profit and its ability to repay are unchanged.
 
 ### 5.3 Investor briefings
 
 - **EBITDA.** Briefing on OPDAI (1,965), labelled as such, keeps it outside the MPM rules. Any measure called "EBITDA" that is calculated differently is an MPM [A4 pp. 44–45]. FY2027 should be restated on the same basis.
-- **Adjusted profit after tax.** This is profit for the year without the after-tax vehicle gain. It is a subtotal not listed in para 118. If it appears in investor presentations, press releases or management commentary for the period, it **is an MPM** [P1 paras 117–119, B119–B120]. Confirming this is assumption B5. The note must reconcile it to profit for the year and give the tax effect of the 30 gain, including how that effect was determined [P1 para 123]. Using the 29.8% effective tax rate as a working proxy, which approximates a pro rata allocation of the year's tax (450 ÷ 1,510) [P1 para B141(b)], adjusted profit is 1,060 − (30 × 70.2%) = **about 1,039**.¹ Dropping the measure would not avoid disclosure, because para 124 requires an explanation of the change.
+- **Adjusted profit after tax.** This is profit for the year without the after-tax vehicle gain. It is a subtotal not listed in para 118. If it appeared in investor presentations, press releases or management commentary for the period, it would be an MPM [P1 paras 117–119, B119–B120]. **Management confirms it is not used in public communications (B5), so it is not an MPM at present** and no MPM note is needed. The test is repeated each period. If the measure is later used publicly, the note must reconcile it to profit for the year and give the tax effect of the 30 gain, including how that effect was determined [P1 para 123], and the new measure must be explained [P1 para 124]. The agreed tax method is a pro rata allocation of the year's tax at the 29.8% effective rate (450 ÷ 1,510) [P1 para B141(b)] (B4), giving adjusted profit of 1,060 − (30 × 70.2%) = **about 1,039**.¹
 
-¹ *Management guidance: the actual cash tax will be at the marginal rate (29% plus any applicable super tax), applied to the taxable gain, not the accounting gain of 30. For the final MPM note, the tax effect should be determined under para B141, for example at the statutory rate on the transaction, including deferred tax, and kept separate from this cash-tax estimate.*
+¹ *Management guidance: the actual cash tax will be at the marginal rate (29% plus any applicable super tax), applied to the taxable gain, not the accounting gain of 30. This cash-tax estimate is kept separate from the MPM tax effect, which management has agreed to determine by the pro rata method under para B141(b) (B4).*
 
 ### 5.4 Cash flow statement (illustrative, FY2026)
 
@@ -265,10 +265,10 @@ The total change in cash does not change.
 
 ## 6. Recommendations to the CFO
 
-1. **Check the loan agreement now.** Confirm whether covenant EBITDA uses frozen GAAP. If it uses reported figures, agree a frozen-GAAP clause or a new multiple with the lender before the FY2027 audit, because headroom falls from 505 to 325.
+1. **The CFO checks the loan agreement now.** Confirm whether covenant EBITDA uses frozen GAAP. If it uses reported figures, agree a frozen-GAAP clause or a new multiple with the lender before the FY2027 audit, because headroom falls from 505 to 325.
 2. **Start the transition project.** Map every general ledger account to an IFRS 18 category, so that FY2027 can be restated and reconciled line by line [P1 paras C2–C3].
 3. **Replace EBITDA in briefings with OPDAI, using the IFRS 18 label.** This keeps it outside the MPM rules [P1 para 118(b)].
-4. **Prepare the MPM note** for adjusted profit after tax, including its tax and non-controlling-interest effects (nil, if there are none). Agree the wording with the auditors early [P1 paras 122–124, B141].
+4. **Re-test adjusted profit after tax each period.** It is not an MPM while it stays out of public communications (B5). If it is used publicly, prepare the MPM note, with the tax effect on the agreed pro rata basis and a nil non-controlling-interest effect, and agree the wording with the auditors early [P1 paras 122–124, B141(b)].
 5. **Build the expenses-by-nature note** from the ledger, including the split by line item and descriptions of each function line [P1 paras 82(b), 83].
 6. **Rebuild the cash flow template.** Brief analysts that operating cash flow rises by about 220 purely because of reclassification [P4 paras 16–20, 34A].
 7. **Plan the September 2027 quarterly report**, with the new subtotals, the reconciliations and the MPM note [P1 paras C4–C5; P8 para 16A(m)].
@@ -301,31 +301,32 @@ The total change in cash does not change.
 
 ---
 
-## 8. What could not be verified, and assumptions to confirm
+## 8. What could not be verified, and assumptions with management's answers
 
 ### A. Points not fully verified
 
 | # | Point | What supports it | Remaining risk and action |
 |---|---|---|---|
-| A-i | Where the S.R.O. copy came from | The text was read in full (P2), and its number, date and wording match published accounts (A1–A3). The copy was supplied by the company and was not downloaded from the SECP website, which could not be reached. | Very low. Optionally confirm it against the Gazette. |
+| A-i | Where the S.R.O. copy came from | The text was read in full (P2), and its number, date and wording match published accounts (A1–A3). The copy was supplied by the company. | None. Management accepts the copy held; no Gazette comparison is needed |
 | A-ii | Whether early adoption is allowed in Pakistan | The S.R.O. does not address it [P2 p. 1] | None, because early adoption is not recommended |
 | A-iii | Exact wording of IFRS 18 and IAS 7 | **Resolved.** Every IFRS 18 and IAS 7 paragraph cited was checked against the IFRS Foundation's official text (P1, P4) | None |
+| A-iv | IAS 8 paras 30–31 for the FY2027 report | **Resolved.** IAS 8 para 54J (IAS 8 as amended, p. A1211) lists the paragraphs IFRS 18 amended (1, 3, 5, 11, 32), added (3A, 6A–6N, 27A–27I, 31A–31I) and deleted (2). Paras 30–31 are not among them, so their text (p. A1203) is the same before and after the amendment | None |
 
 All IFRS 18 and IAS 7 citations, including sub-paragraph letters, were checked against the official text. Only text in quotation marks is reproduced exactly.
 
-### B. Assumptions about Saher for management to confirm
+### B. Assumptions about Saher, with management's answers
 
-| # | Assumption | Where used | Status |
+| # | Assumption | Where used | Status (management answers, 10 December 2026) |
 |---|---|---|---|
-| B1 | Scrap sales, the vehicle gain and WPPF/WWF are operating | Section 4 | **Confirmed.** Still to check: whether the 70 includes interest on WPPF balances, and whether Saher identifies it when applying another IFRS. If so, it would be financing [P1 para 61] |
-| B2 | T-bills are cash equivalents or independent investments | Section 4.1 | Either way they are investing, so totals are unaffected |
-| B3 | The covenant uses reported figures, and finance costs are the full 410 | Section 5.2 | **Check the loan agreement immediately** |
-| B4 | 29.8% is used as the tax proxy for the vehicle gain | Section 5.3 | Proxy agreed with management. The final note needs a para B141 method. The cash tax is 29% plus super tax on the taxable gain |
-| B5 | Investor briefings for each period are issued in writing (slides, press releases) | Sections 3.3, 5.3 | To confirm. If not, adjusted profit after tax may not be an MPM |
-| B6 | No IAS 36 impairments in FY2026 | Section 5.1 | To confirm |
-| B7 | FY2026 figures stand in for FY2027 | Sections 2, 4 | Redo on actual FY2027 figures |
-| B8 | Depreciation and employee benefits split by line item. No IAS 36 impairments and no reversals. No non-operating line includes these totals | Section 4.3 | To be prepared from the ledger |
-| B9 | Saher has no non-controlling interests, so their effect in the MPM note is nil | Section 3.3 | To confirm |
+| B1 | Scrap sales, the vehicle gain and WPPF/WWF are operating | Section 4 | **Closed.** Confirmed operating. The WPPF/WWF charge of 70 includes no interest on WPPF balances, so none moves to financing [P1 para 61] |
+| B2 | T-bills are cash equivalents or independent investments | Section 4.1 | **Closed.** The T-bills are independent investments; their income is investing [P1 para 53(c)]. Totals unaffected |
+| B3 | The covenant uses reported figures, and finance costs are the full 410 | Section 5.2 | **With the CFO.** The CFO reviews the loan agreement; both bases stay illustrative until then |
+| B4 | Tax method for the vehicle gain in the MPM reconciliation | Section 5.3 | **Closed.** Pro rata allocation at the 29.8% effective rate [P1 para B141(b)]. Cash tax (29% plus super tax on the taxable gain) is kept separate |
+| B5 | Whether adjusted profit after tax is used in public communications | Sections 3.3, 5.3 | **Closed.** It is not used in public communications, so it is not an MPM. Re-tested each period |
+| B6 | No IAS 36 impairments in FY2026 | Section 5.1 | **Closed.** None. OPDAI of 1,965 is the para 118(b) subtotal |
+| B7 | FY2026 figures stand in for FY2027 | Sections 2, 4 | **Task.** FY2026 accepted as the illustration; restate on actual FY2027 figures (manual task T12) |
+| B8 | Depreciation and employee benefits split by line item. No non-operating line includes these totals | Section 4.3 | **Task.** FRM prepares the split from the ledger |
+| B9 | Saher has no non-controlling interests | Section 3.3 | **Closed.** None, so any non-controlling-interest effect is nil |
 
 ---
 

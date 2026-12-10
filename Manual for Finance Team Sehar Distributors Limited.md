@@ -2,9 +2,9 @@
 
 **For:** Finance team, Saher Distributors Limited
 **Prepared by:** Financial Reporting
-**Date:** 9 December 2026
-**Status:** Draft for review
-**Based on:** *Paper: IFRS 18: What It Changes and What It Means for Saher Distributors Limited* (9 December 2026), called **"the paper"** below.
+**Date:** 9 December 2026, revised 10 December 2026
+**Status:** Draft for review. The revision records management's answers to assumptions B1–B9 (section 9) and the IAS 8 check (section 13).
+**Based on:** *Paper: IFRS 18: What It Changes and What It Means for Saher Distributors Limited* (9 December 2026, revised 10 December 2026), called **"the paper"** below.
 
 *Saher Distributors Limited is a fictional company used for an ICAP assignment. All amounts are in Rs million.*
 
@@ -15,7 +15,7 @@
 - **Figures and terms are the paper's.** If you find a difference, the paper wins until the CFO approves a change.
 - **Worked examples use FY2026 figures**, the latest available. Repeat every step on actual FY2027 figures (assumption B7).
 - **Citations** use the paper's codes, plus P11 (IAS 8) and P12 (IFRIC). "[P1 para 69]" means IFRS 18 paragraph 69; "[P4 para 34A]" means IAS 7 paragraph 34A. Section 12 lists the sources.
-- **Open points** are the paper's assumptions B1 to B9. Section 9 gives each an owner.
+- **Assumptions** B1 to B9 are the paper's. Section 9 gives management's answer to each; three continue as tasks (B3, B7, B8).
 - **Owners** are proposed roles: FRM (Financial Reporting Manager), Treasury, Tax, IR (Investor Relations), CoSec (Company Secretary) and IT (ERP team). **Target dates are for the CFO to set.**
 
 ---
@@ -42,7 +42,7 @@
 | Profit for the year | 1,060 | **1,060** |
 | EBITDA (Saher's way) → OPDAI | 2,145 | **1,965** |
 | Covenant cover (reported basis, illustrative) | 5.23 times | **4.79 times** |
-| Adjusted profit after tax (MPM, if used in public communications) | – | **about 1,039** |
+| Adjusted profit after tax (not an MPM: not used in public communications, B5) | – | **about 1,039** |
 | Operating cash flow | – | **220 higher** |
 
 Early adoption is **not recommended** (paper, recommendation 9).
@@ -55,13 +55,13 @@ Saher's first IFRS 18 year starts on 1 July 2027 [P1 para C1; P2 p. 1]. FY2027, 
 
 | # | Task | Owner | Must be ready before |
 |---|---|---|---|
-| T1 | **Read the loan agreement's EBITDA, finance-cost and frozen-GAAP terms (B3)** | Treasury | **Immediately** |
+| T1 | **Review the loan agreement's EBITDA, finance-cost and frozen-GAAP terms (B3)** | CFO | **Immediately** |
 | T2 | Appoint a project lead; approve this manual | CFO | T3 |
 | T3 | Map every ledger account to an IFRS 18 category; add a category field in the ERP (section 3) | FRM, IT | Half-year to 31 Dec 2026 |
 | T4 | Re-tag FY2027 postings from 1 July 2026 | IT, FRM | Half-year to 31 Dec 2026 |
-| T5 | Close assumptions B1, B2, B5, B6, B8, B9 (section 9) | FRM, IR, CoSec | Notes drafted (T8) |
+| T5 | Prepare the B8 line split; re-test public communications each period (B5). B1, B2, B4, B6 and B9 are closed (section 9) | FRM, IR | Notes drafted (T8) |
 | T6 | Keep a "shadow" IFRS 18 version of each FY2027 quarter and year-to-date period | FRM | Each FY2027 quarterly report |
-| T7 | Agree the tax method for the MPM note (B4) | Tax | T8 |
+| T7 | Tax method for any MPM note agreed: pro rata at 29.8% (B4) | Tax | Done |
 | T8 | Draft the new notes and templates (sections 4–6); share them with the auditors | FRM | FY2027 year end |
 | T9 | Brief the audit committee (document 3) | CFO | FY2027 year end |
 | T10 | If the covenant uses reported figures, agree a frozen-GAAP clause or new multiple with the lender | Treasury, CFO | FY2027 audit |
@@ -113,21 +113,21 @@ This agrees with paper section 4.1. Most lines do not move.
 |---|---:|---|---|
 | Other income: scrap sales | 100 | Operating | Other operating income [P1 paras 52–53] |
 | Other income: gain on disposal of delivery vehicles | 30 | Operating | Other operating income [P1 paras 52, 53(c), B48(a)] |
-| Other income: profit on bank deposits and T-bills | 140 | **Investing** | Income from bank deposits and T-bills [P1 paras 53(b)–(c), 54, 56] |
+| Other income: profit on bank deposits and T-bills | 140 | **Investing** | Income from bank deposits and T-bills [P1 paras 53(b)–(c), 54, 56]; the T-bills are independent investments (B2) |
 | Other income: dividends from listed shares | 40 | **Investing** | Dividend income [P1 paras 53(c), 54] |
 | Share of profit of associate | 75 | **Investing** | Share of profit of associate [P1 paras 53(a), 54, 75(a)(iii)] |
 | Finance costs: running finance and term loan | (350) | **Financing** | Interest on borrowings [P1 paras 59(a), 60, B52(a)] |
 | Finance costs: lease liabilities | (60) | **Financing** | Interest on lease liabilities [P1 paras 59(b), 61, B54(c)] |
 | Taxation | (450) | Income taxes | Taxation [P1 para 67] |
 
-Management has confirmed that scrap sales, the vehicle gain and WPPF/WWF are operating (paper, B1).
+Management has confirmed that scrap sales, the vehicle gain and WPPF/WWF are operating, and that the WPPF/WWF charge includes no interest on WPPF balances (paper, B1).
 
 ### 3.3 How to do it in the ledger
 
 1. **Export the trial balance** for FY2026 and FY2027 to date.
 2. **Add two columns**, "IFRS 18 category" and "New line item", and fill them from 3.2. Use the rules in 3.1 for any other account. Do not use the label "Other income": "other" is allowed only when no more informative label exists [P1 para B25], and labels must describe faithfully what a line contains [P1 para 43].
 3. **Split mixed accounts.** Watch for:
-   - interest on WPPF balances inside the 70: financing only if Saher identifies it when applying another IFRS; otherwise operating (B1) [P1 para 61];
+   - interest on WPPF balances: management confirms there is none in the FY2026 charge of 70 (B1). If any arises, it is financing only if Saher identifies it when applying another IFRS [P1 para 61];
    - bank charges inside finance costs: only expenses from measuring a borrowing, and costs of issuing or extinguishing it, are financing [P1 para 60]; general bank service charges are operating [P1 para 52];
    - exchange differences on a loan, which follow the loan into financing [P1 para B65].
 4. **Second review** of every account tagged investing or financing, signed off.
@@ -183,7 +183,7 @@ The "Change" column must total zero at profit before taxation. Lines above opera
 ### 4.3 Points to watch on actual FY2027 figures
 
 - Re-check each reclassification on actual amounts (B7).
-- Any non-controlling interests: show the profit split outside the categories [P1 para 76]; assumed none (B9).
+- Non-controlling interests: management confirms there are none (B9). If any arise, show the profit split outside the categories [P1 para 76].
 - Current-period reconciliations are optional [P1 para C6].
 
 ---
@@ -209,20 +209,20 @@ A company presenting expenses by function must disclose five totals, and their s
 | Depreciation | [ledger] | [ledger] | [ledger] | 280 |
 | Amortisation | – | – | 20 | 20 |
 | Employee benefits | [ledger] | [ledger] | [ledger] | 1,150 |
-| Impairment losses and reversals (IAS 36) | – | – | – | none reported (B6) |
+| Impairment losses and reversals (IAS 36) | – | – | – | nil (confirmed, B6) |
 | Inventory write-downs (net of reversals) | 45 | – | – | 45 |
 
 Steps:
 
 1. Allocate depreciation to the three lines from the fixed asset register, by cost centre (B8).
 2. Allocate employee benefits from payroll by cost centre, including IAS 19 items and any share-based payments [P1 para 83(a)(iii)].
-3. Capture reversals as well as losses: inventory write-downs and their reversals [P1 para 83(a)(v)], and IAS 36 impairment losses and their reversals [P1 para 83(a)(iv)]. Show "nil" only once B6 confirms there are none.
+3. Capture reversals as well as losses: inventory write-downs and their reversals [P1 para 83(a)(v)], and IAS 36 impairment losses and their reversals [P1 para 83(a)(iv)]. Management confirms no IAS 36 impairments or reversals (B6), so show "nil"; recheck each period.
 4. List any line outside the operating category that contains part of a total [P1 para 83(b)(ii)]. On current facts there is none (paper section 4.3).
 5. Agree each total to the IAS 16, IAS 38, IFRS 16, IAS 19 and IAS 2 notes.
 
 ### 5.3 Label OPDAI, not EBITDA
 
-The figure of 1,965 (1,665 + 300) is **operating profit before depreciation, amortisation and IAS 36 impairments** (OPDAI). Para 118(b) lists it, so it is not an MPM [P1 para 118(b)]. This holds only while all depreciation and amortisation sit in operating expenses (they do) and there are no IAS 36 impairments (B6).
+The figure of 1,965 (1,665 + 300) is **operating profit before depreciation, amortisation and IAS 36 impairments** (OPDAI). Para 118(b) lists it, so it is not an MPM [P1 para 118(b)]. This holds only while all depreciation and amortisation sit in operating expenses (they do) and there are no IAS 36 impairments (management confirms none, B6).
 
 Action: wherever Saher reports this figure, use the IFRS 18 description, not "EBITDA" [P1 para 43; A4 pp. 44–45]. Do not continue the old EBITDA of 2,145. If it were used in public communications, it would be an MPM needing an audited reconciliation [P1 paras 117, 122–123].
 
@@ -232,25 +232,27 @@ Adjusted profit after tax is an MPM if Saher uses it in **public communications*
 
 **Test (B5).** For each period, IR lists every communication that uses the measure. FRM then records three things: whether the communication is public, whether the measure shows management's view of performance as a whole, and whether para 118 lists it or IFRS requires it [P1 paras 117–118]. Apply the same test to any use of the old EBITDA.
 
+**Current result (B5).** Management confirms adjusted profit after tax is not used in public communications. It is therefore **not an MPM, and no MPM note is needed at present**. The reconciliation and draft wording below are kept ready in case the measure is used publicly in a later period.
+
 All MPMs go in one note [P1 para 122]. For each, disclose why it is useful, how it is calculated, a reconciliation to the most directly comparable subtotal, the tax and non-controlling-interest effect of each reconciling item, and how the tax effect was determined [P1 para 123].
 
-**Worked reconciliation (FY2026, illustrative)**
+**Worked reconciliation, if the measure becomes an MPM (FY2026, illustrative)**
 
 | | Rs million |
 |---|---:|
 | Profit for the year | 1,060 |
 | Less: gain on disposal of delivery vehicles | (30) |
 | Tax effect of the gain (30 × 29.8%) | 9 |
-| Effect on non-controlling interests | nil (B9) |
+| Effect on non-controlling interests | nil (B9, confirmed) |
 | **Adjusted profit after tax** | **about 1,039** |
 
-The 29.8% is the effective rate (450 ÷ 1,510), a proxy for a pro rata allocation [P1 para B141(b)]. It is a proxy only (B4): actual cash tax is 29% plus any super tax on the taxable gain. Tax must choose and document a para B141 method for the final note [P1 paras B141–B142].
+The 29.8% is the effective rate (450 ÷ 1,510). Management has agreed this pro rata allocation as the para B141(b) method (B4) [P1 paras B141–B142]. Actual cash tax, at 29% plus any super tax on the taxable gain, is kept separate.
 
 **Draft note wording**
 
-> *Management-defined performance measures.* The Company uses adjusted profit after tax in its [public communications identified under B5]. This measure provides management's view of an aspect of the Company's financial performance as a whole and is not necessarily comparable with measures sharing similar labels or descriptions provided by other entities. Adjusted profit after tax is profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management uses it because [reason, to be agreed by the CFO]. The tax effect is determined by [para B141 method (B4)]. [If B9 confirms none: There are no non-controlling interests. Otherwise: give the non-controlling-interest effect of each reconciling item.]
+> *Management-defined performance measures.* The Company uses adjusted profit after tax in its [public communications identified under B5]. This measure provides management's view of an aspect of the Company's financial performance as a whole and is not necessarily comparable with measures sharing similar labels or descriptions provided by other entities. Adjusted profit after tax is profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management uses it because [reason, to be agreed by the CFO]. The tax effect is determined by a reasonable pro rata allocation of the current and deferred tax of the Company, at its effective tax rate for the year. There are no non-controlling interests.
 
-Bracketed text stays in the draft until B4, B5 and B9 are closed. Use the note only if the B5 test finds an MPM.
+B4 and B9 are closed, and their wording is filled in. The two bracketed items are completed only if the B5 test finds an MPM in a later period, which is the only case in which the note is used.
 
 **Later changes.** Changing, adding or dropping an MPM requires an explanation, the reasons and restated comparatives unless impracticable [P1 para 124]. Dropping it does not avoid disclosure.
 
@@ -308,7 +310,7 @@ Steps:
 
 ### 7.1 Covenant monitoring
 
-Until the loan agreement is read (B3), Treasury tracks the covenant monthly on both bases (paper section 5.2):
+Until the CFO has reviewed the loan agreement (B3), Treasury tracks the covenant monthly on both bases (paper section 5.2):
 
 | | Reported (IFRS 18) | Frozen GAAP (IAS 1) |
 |---|---:|---:|
@@ -364,19 +366,19 @@ FRM fills [X] and [Y] from the restated FY2027 figures.
 
 ## 9. Open assumptions: actions and owners
 
-These are the paper's assumptions B1 to B9 (paper section 8B). The CFO sets the deadlines; B3 is immediate.
+These are the paper's assumptions B1 to B9 (paper section 8B), with management's answers of 10 December 2026. Six are closed; B3, B7 and B8 continue as tasks. The CFO sets the deadlines; B3 is immediate.
 
-| # | Action | Owner | If the answer differs |
-|---|---|---|---|
-| B1 | Check whether the WPPF/WWF charge of 70 includes interest on WPPF balances, and whether Saher identifies it under another IFRS | FRM | If identified, that interest moves to financing [P1 para 61]; recheck operating profit, finance costs and covenant |
-| B2 | Confirm whether T-bills are cash equivalents or independent investments | Treasury | No effect on totals: investing either way |
-| B3 | **Read the loan agreement's EBITDA, finance-cost and frozen-GAAP terms. Immediately.** | Treasury | If reported basis: headroom 325, not 505; act under T10 |
-| B4 | Choose and document the para B141 tax method for the vehicle gain | Tax | Adjusted profit moves slightly from about 1,039 |
-| B5 | List each period's communications using the measure; FRM assesses whether each is public (section 5.4) | IR, FRM | If none is public, adjusted profit after tax is not an MPM |
-| B6 | Confirm any IAS 36 impairments in FY2026 and FY2027 | FRM | Add to the nature note; OPDAI excludes them [P1 para 118(b)] |
-| B7 | Redo the restatement on actual FY2027 figures | FRM | All worked figures are replaced |
-| B8 | Split depreciation and employee benefits by line; record reversals; confirm no non-operating line includes them | FRM | Completes the nature note [P1 para 83(b)] |
-| B9 | Confirm there are no non-controlling interests | CoSec | Add the NCI effect [P1 paras 76, 123(d)] |
+| # | Question | Answer (10 December 2026) | Owner | Status and effect |
+|---|---|---|---|---|
+| B1 | Does the WPPF/WWF charge of 70 include interest on WPPF balances identified under another IFRS? | No | FRM | **Closed.** All 70 stays operating [P1 para 61]; no figures change |
+| B2 | Are the T-bills cash equivalents or independent investments? | Independent investments | Treasury | **Closed.** Investing under para 53(c); totals unaffected |
+| B3 | What do the loan agreement's EBITDA, finance-cost and frozen-GAAP terms say? | The CFO reviews the agreement | CFO | **With the CFO. Immediately.** If reported basis: headroom 325, not 505; act under T10 |
+| B4 | Which para B141 method gives the tax effect of the vehicle gain? | Pro rata at the 29.8% effective rate | Tax | **Closed.** Adjusted profit about 1,039 [P1 para B141(b)] |
+| B5 | Is adjusted profit after tax used in public communications? | No | IR, FRM | **Closed.** Not an MPM; no MPM note. Re-test each period (section 5.4) |
+| B6 | Any IAS 36 impairments in FY2026 or FY2027 to date? | None | FRM | **Closed.** Nature note shows nil; OPDAI 1,965 stands [P1 para 118(b)] |
+| B7 | Redo the restatement on actual FY2027 figures | FY2026 accepted as the illustration | FRM | **Task T12.** All worked figures are replaced on FY2027 actuals |
+| B8 | Split depreciation and employee benefits by line; confirm no non-operating line includes them | Prepared from the ledger | FRM | **Task (T8).** Completes the nature note [P1 para 83(b)] |
+| B9 | Any non-controlling interests? | None | CoSec | **Closed.** NCI effect nil [P1 paras 76, 123(d)] |
 
 ---
 
@@ -385,7 +387,7 @@ These are the paper's assumptions B1 to B9 (paper section 8B). The CFO sets the 
 Tick and initial each item. The reviewer signs each block.
 
 **A. Start**
-- [ ] Loan agreement read; covenant basis confirmed (B3)
+- [ ] Loan agreement reviewed by the CFO; covenant basis confirmed (B3)
 - [ ] Project lead appointed; manual approved; target dates set by the CFO
 - [ ] Early adoption: not adopted
 
@@ -467,14 +469,14 @@ The codes are the paper's (full details in paper section 7), plus P11 and P12, w
 
 | # | Point | Status |
 |---|---|---|
-| A-i | Origin of the S.R.O. copy | Supplied by the company. The SECP website lists the S.R.O. (record dated 18 December 2025), but its PDF was not compared with the folder copy or the Gazette. Very low risk |
+| A-i | Origin of the S.R.O. copy | Supplied by the company. The SECP website lists the S.R.O. (record dated 18 December 2025). Management accepts the copy held; no Gazette comparison is needed |
 | A-ii | IAS 34 paras 16A(m) and 61 | Cited from the online text, as in the paper; no copy in the folder |
 | A-viii | Final wording of the IFRIC agenda decision (P12) | The November 2026 conclusion awaits the IASB. The wording summarised in 5.4 is from the June 2026 tentative decision. Recheck before the MPM note is finalised |
-| A-iii | IAS 8 version | The folder copy is IAS 8 as amended by IFRS 18. Paras 30–31 are cited from it. The FY2027 report applies the pre-amendment IAS 8, whose paras 30–31 are understood to be the same but were not checked against a copy |
+| A-iii | IAS 8 version | **Resolved.** The folder copy is IAS 8 as amended by IFRS 18. Its para 54J (p. A1211) lists the paragraphs IFRS 18 amended (1, 3, 5, 11, 32), added (3A, 6A–6N, 27A–27I, 31A–31I) and deleted (2). Paras 30–31 are not among them, so their text (p. A1203) is the same in the pre-amendment IAS 8 that the FY2027 report applies |
 | A-iv | Owners and task order | Proposed by Financial Reporting; target dates and the covenant alert level are for the CFO |
 | A-v | Draft note wording (sections 5.1, 5.4, 8) | To be checked against the ledger and agreed with the auditors |
-| A-vi | Depreciation and employee-benefit split by line | Not available; marked [ledger] (B8) |
-| A-vii | Assumptions B1–B9 | Open (section 9) |
+| A-vi | Depreciation and employee-benefit split by line | Not available; marked [ledger] (B8), prepared by FRM |
+| A-vii | Assumptions B1–B9 | Answered by management (section 9). B3 is with the CFO; B7 and B8 continue as tasks |
 
 All IFRS 18, IAS 7 and IAS 8 paragraphs cited, including the additions after the second review (paras 41, 83(a)(iv), B26 and IAS 7 para 32), were checked against the official texts in the project folder (P1, P4, P11).
 
